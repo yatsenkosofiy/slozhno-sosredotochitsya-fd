@@ -1,4 +1,9 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+:root{
+  --bg-image: url('../images/cover-image-dark.png');
+  --bg-color: #000028;
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --theme-select-text-color: var(--accent-color);
+  --title-color: #db00ff;
+  --font-main: 'IBM Plex mono', monospace;
+}

@@ -1,5 +1,148 @@
-/* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
-
 .page {
-  /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  background-image: var(--bg-image);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  background-color: var(--bg-color);
+  margin: 0;
+}
+
+.header {
+  height: 100vh;
+  min-height: 668px;
+  display: grid;
+  padding: 20px;
+  grid-template-rows: auto 1fr auto;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.decorated-zone {
+  position: relative;
+}
+
+.decorated-zone::before {
+  content: "";
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 25px;
+  height: 25px;
+  border-top: 1px solid var(--accent-color);
+  border-right: 1px solid var(--accent-color);
+}
+
+.decorated-zone::after {
+  content: "";
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  width: 25px;
+  height: 25px;
+  border-bottom: 1px solid var(--accent-color);
+  border-left: 1px solid var(--accent-color);
+}
+
+.header__rec {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  right: 29px;
+  top: 20px;
+  font-family: var(--font-main);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 25px;
+  color: var(--accent-color);
+}
+
+.header__rec::after {
+  content: "";
+  display: block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: var(--accent-color);
+  box-shadow: 0 0 4px 2px var(--accent-color);
+}
+
+:root.theme-light .header__rec {
+  display: none;
+}
+
+.header__theme-menu {
+  display: flex;
+  justify-content: center;
+}
+
+.header__theme-menu-list {
+  display: flex;
+  align-items: center;
+  list-style-type: none;
+  gap: 10px;
+}
+
+.header__theme-menu-button {
+  background-color: transparent;
+  width: 70px;
+  height: 26px;
+  font-family: var(--font-main);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 18px;
+  text-align: center;
+  color: var(--theme-select-text-color);
+  border-style: none;
+}
+
+.header__theme-menu-button_active {
+  border: 1px solid var(--theme-select-text-color);
+}
+
+.title {
+  align-self: center;
+  font-family: var(--font-main);
+  font-style: normal;
+  font-weight: 700;
+  font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  line-height: 82.5%;
+  color: var(--title-color);
+}
+.header__title {
+  /* Почему-то для мобилок нужно использовать это значение;
+     скорее всего, между этими клэмпами нужно переключаться в зависимости
+     от выдачи какого-то из медиазапросов */
+  /* font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem); */
+  margin: 0 0 0 -20px;
+  text-shadow: 4px 4px 0px var(--accent-color);
+}
+
+.header_subtitle_container {
+  display: flex;
+  justify-content: end;
+}
+
+.header__subtitle {
+  max-width: 491px;
+}
+
+.title-decor {
+  font-family: var(--font-main);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 23px;
+  color: var(--bg-color);
+  background-color: var(--accent-color);
+}
+
+.footer {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.footer-title {
+  text-shadow: 2px 2px 0px var(--accent-color);
 }
