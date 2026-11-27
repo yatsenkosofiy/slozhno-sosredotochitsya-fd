@@ -96,7 +96,19 @@
   line-height: 18px;
   text-align: center;
   color: var(--theme-select-text-color);
-  border-style: none;
+  border: none;
+}
+
+.header__theme-menu-button:hover {
+  border: 1px solid rgb(from var(--accent-color) r g b / 0.4);
+}
+
+.header__theme-menu-button:focus {
+  outline: none;
+}
+
+.header__theme-menu-button:focus-visible {
+  border-bottom: 1px solid var(--theme-select-text-color);
 }
 
 .header__theme-menu-button_active {
