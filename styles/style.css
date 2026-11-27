@@ -11,8 +11,8 @@
   height: 100vh;
   min-height: 668px;
   display: grid;
-  padding: 20px;
-  grid-template-rows: auto 1fr auto;
+  padding: 0 20px 0;
+  grid-template-rows: 1fr min-content 1fr;
   box-sizing: border-box;
   position: relative;
 }
@@ -75,7 +75,9 @@
 .header__theme-menu {
   display: flex;
   justify-content: center;
+  align-self: start;
 }
+
 
 .header__theme-menu-list {
   display: flex;
@@ -110,6 +112,7 @@
   line-height: 82.5%;
   color: var(--title-color);
 }
+
 .header__title {
   margin: 0 0 0 -20px;
   text-shadow: 4px 4px 0px var(--accent-color);
@@ -118,10 +121,12 @@
 .header_subtitle_container {
   display: flex;
   justify-content: end;
+  align-self: center;
 }
 
 .header__subtitle {
   max-width: 491px;
+  margin: 0;
 }
 
 .title-decor {
