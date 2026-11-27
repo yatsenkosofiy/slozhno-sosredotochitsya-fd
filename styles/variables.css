@@ -1,4 +1,4 @@
-:root{
+:root {
   --bg-image: url('../images/cover-image-dark.png');
   --bg-color: #000028;
   --text-color: #f1b2ce;
@@ -6,4 +6,9 @@
   --theme-select-text-color: var(--accent-color);
   --title-color: #db00ff;
   --font-main: 'IBM Plex mono', monospace;
+}
+
+:root.theme-light .decorated-zone::before,
+:root.theme-light .decorated-zone::after {
+  border-color: var(--text-color);
 }
