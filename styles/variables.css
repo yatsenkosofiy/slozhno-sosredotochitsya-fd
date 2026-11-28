@@ -5,7 +5,11 @@
   --accent-color: #ff0070;
   --theme-select-text-color: var(--accent-color);
   --title-color: #db00ff;
+  --title-decor-color: var(--bg-color);
+  --content-title-color: var(--accent-color);
   --font-main: 'IBM Plex mono', monospace;
+  --line-height: 23.4px;
+  --base-font-size: 18px;
 }
 
 :root.theme-light .decorated-zone::before,

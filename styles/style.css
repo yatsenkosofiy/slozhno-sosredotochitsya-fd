@@ -53,7 +53,7 @@
   font-family: var(--font-main);
   font-style: normal;
   font-weight: 400;
-  font-size: 18px;
+  font-size: var(--base-font-size);
   line-height: 25px;
   color: var(--accent-color);
 }
@@ -91,7 +91,7 @@
   height: 26px;
   font-family: var(--font-main);
   font-weight: 400;
-  font-size: 18px;
+  font-size: var(--base-font-size);
   line-height: 18px;
   text-align: center;
   color: var(--theme-select-text-color);
@@ -112,6 +112,7 @@
 
 .header__theme-menu-button_active {
   border: 1px solid var(--theme-select-text-color);
+  pointer-events: none;
 }
 
 .title {
@@ -129,7 +130,7 @@
   text-shadow: 4px 4px 0px var(--accent-color);
 }
 
-.header_subtitle_container {
+.header-subtitle-container {
   display: flex;
   justify-content: flex-end;
   align-self: center;
@@ -143,9 +144,9 @@
 .title-decor {
   font-family: var(--font-main);
   font-weight: 700;
-  font-size: 18px;
-  line-height: 23px;
-  color: var(--bg-color);
+  font-size: var(--base-font-size);
+  line-height: var(--line-height);
+  color: var(--title-decor-color);
   background-color: var(--accent-color);
 }
 
@@ -160,10 +161,10 @@
 
 .content-title {
   font-family: var(--font-main);
-  font-size: 18px;
-  line-height: 23px;
+  font-size: var(--base-font-size);
+  line-height: var(--line-height);
   font-weight: 700;
-  color: var(--accent-color);
+  color: var(--content-title-color);
 }
 .content-cards {
   gap: 20px;
@@ -173,14 +174,14 @@
   font-family: var(--font-main);
   font-style: normal;
   font-weight: 400;
-  font-size: 18px;
-  line-height: 23px;
+  font-size: var(--base-font-size);
+  line-height: var(--line-height);
   color: var(--text-color);
 }
 
 .content-text-link {
   text-decoration: none;
-  text-shadow: 1px 1px 0px var(--accent-color);
+  text-shadow: 3px 2px 0px var(--accent-color);
 }
 
 .content-text-link:hover {
@@ -193,6 +194,29 @@
 
 .content-text-link:focus-visible {
   border: 1px solid var(--text-color);
+}
+
+.content-text-link:visited {
+  color: var(--text-color);
+}
+
+.content-section-factors {
+  padding: 80px 20px;
+}
+
+.content-title {
+  margin-bottom: 20px;
+  max-width: 315px;
+}
+
+.factors-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.text-decor-other-font {
+  font-weight: 400;
 }
 
 .gallery-images {
