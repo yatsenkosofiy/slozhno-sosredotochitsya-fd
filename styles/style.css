@@ -87,8 +87,6 @@
 
 .header__theme-menu-button {
   background-color: transparent;
-  width: 70px;
-  height: 26px;
   font-family: var(--font-main);
   font-weight: 400;
   font-size: var(--base-font-size);
@@ -160,6 +158,9 @@
 
 .content-section {
   padding: 0 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 .content-section-columns {
@@ -173,9 +174,20 @@
   line-height: var(--line-height);
   font-weight: 700;
   color: var(--content-title-color);
+  margin: 0;
+  max-width: 315px;
 }
+
 .content-cards {
+  display: flex;
+  flex-direction: column;
   gap: 20px;
+}
+
+.content-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .content-card-text {
@@ -185,6 +197,7 @@
   font-size: var(--base-font-size);
   line-height: var(--line-height);
   color: var(--text-color);
+  margin: 0;
 }
 
 .content-text-link {
@@ -206,11 +219,6 @@
 
 .content-text-link:visited {
   color: var(--text-color);
-}
-
-.content-title {
-  margin-bottom: 20px;
-  max-width: 315px;
 }
 
 .factors-list {
@@ -268,4 +276,72 @@
 
 .footer-title {
   text-shadow: 2px 2px 0px var(--accent-color);
+}
+
+@media (max-width: 668px) {
+  .header {
+    min-height: 668px;
+    padding: 10px;
+  }
+
+  .header__theme-menu {
+    justify-self: end;
+    align-self: center;
+    justify-content: flex-end;
+  }
+
+  .header__theme-menu-list {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  .header__theme-menu-button {
+    width: 70px;
+    min-height: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .header__rec {
+    top: 10px;
+    right: 18px;
+  }
+
+  .header__title {
+    margin: 0;
+  }
+
+  .decorated-zone::before {
+    top: 10px;
+    right: 10px;
+  }
+
+  .decorated-zone::after {
+    bottom: 10px;
+    left: 10px;
+  }
+
+  .content {
+    gap: 50px;
+    margin: 40px 0 40px;
+  }
+
+  .content-section {
+    padding: 0 10px 0;
+  }
+
+  .content-section-columns {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .factors-list {
+    grid-template-columns: auto;
+  }
+
+  .gallery-images {
+    display: flex;
+    flex-direction: column;
+  }
 }
