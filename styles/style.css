@@ -148,6 +148,14 @@
   line-height: var(--line-height);
   color: var(--title-decor-color);
   background-color: var(--accent-color);
+  margin: 0;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  margin: 60px 0 60px;
 }
 
 .content-section {
@@ -198,10 +206,6 @@
 
 .content-text-link:visited {
   color: var(--text-color);
-}
-
-.content-section-factors {
-  padding: 80px 20px;
 }
 
 .content-title {
