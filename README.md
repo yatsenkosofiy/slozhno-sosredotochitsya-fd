@@ -1,1 +1,1 @@
-https://github.com/yatsenkosofiy/slozhno-sosredotochitsya-fd
+https://github.com/yatsenkosofiy/slozhno-sosredotochitsya-fd.git
