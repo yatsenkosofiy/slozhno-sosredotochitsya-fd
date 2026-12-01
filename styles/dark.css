@@ -5,5 +5,6 @@
   --accent-color: #ff0070;
   --theme-select-text-color: var(--accent-color);
   --title-color: #db00ff;
+  --color-button: rgba(255, 0, 112, 0.4);
 }
 

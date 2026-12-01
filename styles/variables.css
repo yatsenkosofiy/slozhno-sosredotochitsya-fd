@@ -10,6 +10,7 @@
   --font-main: 'IBM Plex mono', monospace;
   --line-height: 23.4px;
   --base-font-size: 18px;
+  --color-button: rgba(255, 0, 112, 0.4);
 }
 
 :root.theme-light .decorated-zone::before,

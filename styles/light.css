@@ -8,16 +8,20 @@
   --title-decor-color: var(--text-color);
   --content-title-color: var(--text-color);
   --theme-select-text-color: var(--text-color);
+  --color-button: rgba(53, 52, 48, 0.4);
 }
 
 @media (prefers-color-scheme: light) {
   :root{
-    --bg-image: url('../images/cover-image-light.png');
-    --bg-color:#ffeef6;
-    --text-color: #353430;
-    --title-color: #ffc2e6;
-    --title-shadow: #ff8dcb;
-    --accent-color: #ff8dcb;
-    --theme-select-text-color: var(--text-color);
+  --bg-image: url('../images/cover-image-light.png');
+  --bg-color:#ffeef6;
+  --text-color: #353430;
+  --title-color: #ffc2e6;
+  --title-shadow: #ff8dcb;
+  --accent-color: #ff8dcb;
+  --title-decor-color: var(--text-color);
+  --content-title-color: var(--text-color);
+  --theme-select-text-color: var(--text-color);
+  --color-button: rgba(53, 52, 48, 0.4);
   }
 }
