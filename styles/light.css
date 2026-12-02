@@ -11,8 +11,12 @@
   --color-button: rgba(53, 52, 48, 0.4);
 }
 
+.theme-light .header__rec {
+  display: none;
+}
+
 @media (prefers-color-scheme: light) {
-  :root{
+  :root:not(.theme-dark):not(.theme-light){
   --bg-image: url('../images/cover-image-light.png');
   --bg-color:#ffeef6;
   --text-color: #353430;
@@ -22,6 +26,14 @@
   --title-decor-color: var(--text-color);
   --content-title-color: var(--text-color);
   --theme-select-text-color: var(--text-color);
-  --color-button: rgba(53, 52, 48, 0.4);
+  --color-button: rgba(53, 52, 48, 0.4)
+}
+  :root:not(.theme-dark):not(.theme-light) .header__rec {
+  display: none;
+  }
+
+  :root:not(.theme-dark):not(.theme-light) .decorated-zone::before,
+  :root:not(.theme-dark):not(.theme-light) .decorated-zone::after {
+    border-color: #353430; /* Цвет text-color для светлой темы */
   }
 }
