@@ -374,6 +374,10 @@
     flex-direction: column;
   }
 
+  .content-title {
+    max-width: 100%;
+  }
+
   .factors-list {
     grid-template-columns: auto;
   }
