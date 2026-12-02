@@ -1,3 +1,4 @@
+/* у меня максимальное расширение ноутбука - это 800px по высоте, я не могу проверить макет 1024 px, он все сжимает вверх*/
 .page {
   background-image: var(--bg-image);
   background-position: center;
@@ -84,7 +85,7 @@
   align-items: center;
   list-style-type: none;
   gap: 10px;
-  margin: 16px 0;
+  margin: 20px 0;
 }
 
 .header__theme-menu-button {
@@ -137,7 +138,7 @@
   display: flex;
   justify-content: flex-end;
   align-self: center;
-  padding-bottom: 17px;
+  padding: 0;
 }
 
 .header__subtitle {
@@ -286,7 +287,8 @@
   text-shadow: 2px 2px 0px var(--accent-color);
 }
 
-@media (mix-width: 768px)  {
+@media (max-width: 768px) {
+
   .header__theme-menu {
     justify-self: end;
     align-self: center;
@@ -304,6 +306,10 @@
     display: flex;
     align-items: center;
     justify-content: center;
+  }
+
+  .header__subtitle {
+    max-width: 364px;
   }
 
   .factors-list {
@@ -324,8 +330,8 @@
   }
 
   .header-subtitle-container {
-  padding-bottom: 0px;
-}
+    padding-bottom: 0px;
+  }
 
   .header__theme-menu-list {
     flex-direction: column;
