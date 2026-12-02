@@ -323,6 +323,10 @@
     justify-content: flex-end;
   }
 
+  .header-subtitle-container {
+  padding-bottom: 0px;
+}
+
   .header__theme-menu-list {
     flex-direction: column;
     align-items: flex-end;
